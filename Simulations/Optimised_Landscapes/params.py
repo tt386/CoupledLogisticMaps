@@ -46,7 +46,7 @@ SPECIAL_SOLUTIONS = True
 
 eject_box = 10         # "Eject" moves a node to uniform on [-eject_box, eject_box]^2 (units of sigma)
 satellite_radius = 2   # Core-satellite: satellites evenly spaced on a circle of this radius (units of sigma)
-expel_distance = 3#1e6   # Expelled-core-satellite: expelled nodes evenly spaced on a circle of this radius
+expel_distance = 10#1e6   # Expelled-core-satellite: expelled nodes evenly spaced on a circle of this radius
                        # (units of sigma). Gaussian/exponential coupling is exactly 0 here; a power law
                        # with exponent p still couples at ~expel_distance^-p
 
