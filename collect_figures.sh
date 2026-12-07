@@ -15,7 +15,7 @@ SIM_DIR="$ROOT_DIR/Simulations"
 OUT_DIR="$ROOT_DIR/RawFigs"
 
 HEATMAP_RUN="$SIM_DIR/Heatmaps/SaveFiles/Gaussian_N_10-1000_nums_11_sigmas_20_0.01-1.00_r_1.80-2.00_rsearch_2.00_repeats_1000"
-LANDSCAPE_RUN="$SIM_DIR/Optimised_Landscapes/SaveFiles/Gaussian_sigma_1.00_pop_100_gens_500_p_1-1e-03_lf_0.900_jump_0.010-6.0_init_5.0_rsearch_1.50-2.10_special_eject_10.0_sat_2.0_expel_3e+00"
+LANDSCAPE_RUN="$SIM_DIR/Optimised_Landscapes/SaveFiles/Gaussian_sigma_1.00_pop_100_gens_500_p_1-1e-03_lf_0.900_jump_0.010-6.0_init_5.0_rsearch_1.50-2.10_special_eject_10.0_sat_2.0_expel_1e+01"
 
 # source  destination name
 FIGURES=(
